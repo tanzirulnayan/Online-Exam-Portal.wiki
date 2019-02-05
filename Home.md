@@ -1,6 +1,5 @@
-# Project Title: Online Exam Portal
+# Online Exam Portal
 
-## Short Description:
 ### User Groups:
 1.	Admin
 2.	Teacher
