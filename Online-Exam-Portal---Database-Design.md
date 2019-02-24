@@ -1,1 +1,1 @@
-![db schema](https://drive.google.com/open?id=15N8NGkTZpVtD6l723NkQUvG37hbq1Yna)
+![db design](https://drive.google.com/open?id=1sl0EGVMtcko9KX4KIzbiR22F6njnNDFe)
